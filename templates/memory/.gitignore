@@ -1,0 +1,9 @@
+.memory.db
+.memory.db-shm
+.memory.db-wal
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+.obsidian/workspace*.json
